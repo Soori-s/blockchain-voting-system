@@ -1,0 +1,15 @@
+{
+  "name": "blockchain",
+  "version": "1.0.0",
+  "description": "Smart contracts and compilation/deployment scripts for Secure E-Voting",
+  "main": "scripts/deploy.js",
+  "scripts": {
+    "compile": "node scripts/compile.js",
+    "deploy": "node scripts/deploy.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "solc": "^0.8.20",
+    "web3": "^4.16.0"
+  }
+}

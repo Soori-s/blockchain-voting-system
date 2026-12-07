@@ -1,0 +1,12 @@
+{
+  "name": "blockchain-voting-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Secure Blockchain-Based E-Voting System",
+  "scripts": {
+    "backend": "npm --prefix backend run dev",
+    "frontend": "npm --prefix frontend run dev",
+    "blockchain:compile": "npm --prefix blockchain run compile",
+    "blockchain:deploy": "npm --prefix blockchain run deploy"
+  }
+}
