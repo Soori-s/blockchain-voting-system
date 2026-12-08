@@ -2,11 +2,11 @@
   "network": "ganache",
   "chainId": "1337",
   "rpcUrl": "http://127.0.0.1:7545",
-  "deployer": "0xE2E423b9Fa0bee679be946107310a7FccFa17C3e",
-  "deployedAt": "2026-12-07T08:30:04.315Z",
+  "deployer": "0xA23a1830F322D4b73C9AC3A751e1b100bee676e1",
+  "deployedAt": "2026-12-08T14:48:16.934Z",
   "contracts": {
     "Authentication": {
-      "address": "0x757246F6Fa750fA8D49A5b3D45B620F2d14334cb",
+      "address": "0xf5fcC6962409a455D125256A7bA7cB6dd4318C24",
       "abi": [
         {
           "inputs": [],
@@ -151,7 +151,7 @@
       ]
     },
     "VoterRegistration": {
-      "address": "0x3D3Bea8B206BfA3431F0B04dC4fcc86E470e01E4",
+      "address": "0xe11d8CFA4454F678Cd3028bD2a87620211f7b601",
       "abi": [
         {
           "inputs": [
@@ -323,7 +323,7 @@
       ]
     },
     "ElectionManagement": {
-      "address": "0xb2ADc60C63fDbc7ce9C475fB5D7e5e901619549e",
+      "address": "0x79b20f76072E9c6135cF8098cE8b346EFAf80F14",
       "abi": [
         {
           "inputs": [
@@ -753,7 +753,7 @@
       ]
     },
     "Voting": {
-      "address": "0x6E3D85a36bC5B9bc6c3E927C70C077882157d3F4",
+      "address": "0x8363E1D02fA649Cd86Af2E0CbD5f1ED192A91C5C",
       "abi": [
         {
           "inputs": [
@@ -945,7 +945,7 @@
       ]
     },
     "ResultAudit": {
-      "address": "0x3142B5F8F3e7668c268FFe445479B5ea3A888499",
+      "address": "0x5237942159FC5CCE3acfBAf0E2e463FD62383B90",
       "abi": [
         {
           "inputs": [
